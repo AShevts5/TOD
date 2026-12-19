@@ -1,0 +1,407 @@
+Загружено треков: 2471
+Столбцы: ['', 'Song Name', 'Album Name', 'Group Name', 'Lyrics']
+
+Результат обработки:
+1. Sodom - 'Til Death Do Us Unite
+ИСХОДНЫЙ ТЕКСТ: I feel a rifle bullet bore into my heart A sudden impact shock that stops my pulsing blood I see the glory shining light of paradise And insincerities, forever left behind  'Til de ...
+ПОСЛЕ ОЧИСТКИ: i feel a rifle bullet bore into my heart a sudden impact shock that stops my pulsing blood i see the glory shining light of paradise and insincerities forever left behind til death ...
+ТОКЕНЫ: ['i', 'feel', 'a', 'rifle', 'bullet', 'bore', 'into', 'my', 'heart', 'a', 'sudden', 'impact', 'shock', 'that', 'stops', 'my', 'pulsing', 'blood', 'i', 'see']
+БЕЗ СТОП-СЛОВ: ['feel', 'rifle', 'bullet', 'bore', 'heart', 'sudden', 'impact', 'shock', 'stops', 'pulsing', 'blood', 'see', 'glory', 'shining', 'light', 'paradise', 'insincerities', 'forever', 'left', 'behind']
+ПОСЛЕ СТЕММИНГА: ['feel', 'rifl', 'bullet', 'bore', 'heart', 'sudden', 'impact', 'shock', 'stop', 'puls', 'blood', 'see', 'glori', 'shine', 'light', 'paradis', 'insincer', 'forev', 'left', 'behind']
+
+Результат обработки:
+2. The Offspring - (Can't Get My) Head Around You
+ИСХОДНЫЙ ТЕКСТ: Deep inside your soul, there's a hole You don't want to see Every single day, what you say Makes no sense to me ... ...
+ПОСЛЕ ОЧИСТКИ: deep inside your soul theres a hole you dont want to see every single day what you say makes no sense to me ...
+ТОКЕНЫ: ['deep', 'inside', 'your', 'soul', 'theres', 'a', 'hole', 'you', 'dont', 'want', 'to', 'see', 'every', 'single', 'day', 'what', 'you', 'say', 'makes', 'no']
+БЕЗ СТОП-СЛОВ: ['deep', 'inside', 'soul', 'theres', 'hole', 'dont', 'want', 'see', 'every', 'single', 'day', 'say', 'makes', 'sense']
+ПОСЛЕ СТЕММИНГА: ['deep', 'insid', 'soul', 'there', 'hole', 'dont', 'want', 'see', 'everi', 'singl', 'day', 'say', 'make', 'sens']
+
+Результат обработки:
+3. The Hellacopters - (Gotta Get Some Action) Now!
+ИСХОДНЫЙ ТЕКСТ: There comes a time when a man's gotta choose  A time when you have to decide what to do  Watcha' gonna do? Well I got better things to do with my time  Than to sit on my ass and th ...
+ПОСЛЕ ОЧИСТКИ: there comes a time when a mans gotta choose a time when you have to decide what to do watcha gonna do well i got better things to do with my time than to sit on my ass and throw pe ...
+ТОКЕНЫ: ['there', 'comes', 'a', 'time', 'when', 'a', 'mans', 'got', 'ta', 'choose', 'a', 'time', 'when', 'you', 'have', 'to', 'decide', 'what', 'to', 'do']
+БЕЗ СТОП-СЛОВ: ['comes', 'time', 'mans', 'got', 'ta', 'choose', 'time', 'decide', 'watcha', 'gon', 'na', 'well', 'got', 'better', 'things', 'time', 'sit', 'ass', 'throw', 'pearls']
+ПОСЛЕ СТЕММИНГА: ['come', 'time', 'man', 'got', 'ta', 'choos', 'time', 'decid', 'watcha', 'gon', 'na', 'well', 'got', 'better', 'thing', 'time', 'sit', 'ass', 'throw', 'pearl']
+
+Результат обработки:
+4. The Impossibles - (Never) Say Goodbye
+ИСХОДНЫЙ ТЕКСТ: Some summer Sunday Drifting between sleep and waking Your absence brought me to Sick feelings filled me Slowly remembering the bitterness of the final kiss, Motionless We never sai ...
+ПОСЛЕ ОЧИСТКИ: some summer sunday drifting between sleep and waking your absence brought me to sick feelings filled me slowly remembering the bitterness of the final kiss motionless we never said ...
+ТОКЕНЫ: ['some', 'summer', 'sunday', 'drifting', 'between', 'sleep', 'and', 'waking', 'your', 'absence', 'brought', 'me', 'to', 'sick', 'feelings', 'filled', 'me', 'slowly', 'remembering', 'the']
+БЕЗ СТОП-СЛОВ: ['summer', 'sunday', 'drifting', 'sleep', 'waking', 'absence', 'brought', 'sick', 'feelings', 'filled', 'slowly', 'remembering', 'bitterness', 'final', 'kiss', 'motionless', 'never', 'said', 'goodbye', 'gave']
+ПОСЛЕ СТЕММИНГА: ['summer', 'sunday', 'drift', 'sleep', 'wake', 'absenc', 'brought', 'sick', 'feel', 'fill', 'slowli', 'rememb', 'bitter', 'final', 'kiss', 'motionless', 'never', 'said', 'goodby', 'gave']
+
+Результат обработки:
+5. Flogging Molly - (No More) Paddy's Lament
+ИСХОДНЫЙ ТЕКСТ: Wipe the blood from your lip With the flesh of your hand Theres no thorn in the side left to grow So lets cherish the names that we lost for an age With the rue now the supper must ...
+ПОСЛЕ ОЧИСТКИ: wipe the blood from your lip with the flesh of your hand theres no thorn in the side left to grow so lets cherish the names that we lost for an age with the rue now the supper must ...
+ТОКЕНЫ: ['wipe', 'the', 'blood', 'from', 'your', 'lip', 'with', 'the', 'flesh', 'of', 'your', 'hand', 'theres', 'no', 'thorn', 'in', 'the', 'side', 'left', 'to']
+БЕЗ СТОП-СЛОВ: ['wipe', 'blood', 'lip', 'flesh', 'hand', 'theres', 'thorn', 'side', 'left', 'grow', 'lets', 'cherish', 'names', 'lost', 'age', 'rue', 'supper', 'must', 'go', 'traditions']
+ПОСЛЕ СТЕММИНГА: ['wipe', 'blood', 'lip', 'flesh', 'hand', 'there', 'thorn', 'side', 'left', 'grow', 'let', 'cherish', 'name', 'lost', 'age', 'rue', 'supper', 'must', 'go', 'tradit']
+
+Результат обработки:
+6. The Clash - (White Man) In Hammersmith Palais
+ИСХОДНЫЙ ТЕКСТ: Midnight to six man For the first time from Jamaica Dillinger and Leroy Smart Delroy Wilson, your cool operator  Ken Boothe for UK pop reggae With backing bands sound systems And i ...
+ПОСЛЕ ОЧИСТКИ: midnight to six man for the first time from jamaica dillinger and leroy smart delroy wilson your cool operator ken boothe for uk pop reggae with backing bands sound systems and if  ...
+ТОКЕНЫ: ['midnight', 'to', 'six', 'man', 'for', 'the', 'first', 'time', 'from', 'jamaica', 'dillinger', 'and', 'leroy', 'smart', 'delroy', 'wilson', 'your', 'cool', 'operator', 'ken']
+БЕЗ СТОП-СЛОВ: ['midnight', 'six', 'first', 'time', 'jamaica', 'dillinger', 'leroy', 'smart', 'delroy', 'wilson', 'cool', 'operator', 'ken', 'boothe', 'uk', 'pop', 'reggae', 'backing', 'bands', 'sound']
+ПОСЛЕ СТЕММИНГА: ['midnight', 'six', 'first', 'time', 'jamaica', 'dilling', 'leroy', 'smart', 'delroy', 'wilson', 'cool', 'oper', 'ken', 'booth', 'uk', 'pop', 'regga', 'back', 'band', 'sound']
+
+Результат обработки:
+7. Le Butcherettes - /BREATH
+ИСХОДНЫЙ ТЕКСТ: Walking towards the running water No intentions of bringing others Sea sand grinds against my skin  This is good-bye, this is good-bye  The wetness conquers all my truth Allowing m ...
+ПОСЛЕ ОЧИСТКИ: walking towards the running water no intentions of bringing others sea sand grinds against my skin this is goodbye this is goodbye the wetness conquers all my truth allowing my lun ...
+ТОКЕНЫ: ['walking', 'towards', 'the', 'running', 'water', 'no', 'intentions', 'of', 'bringing', 'others', 'sea', 'sand', 'grinds', 'against', 'my', 'skin', 'this', 'is', 'goodbye', 'this']
+БЕЗ СТОП-СЛОВ: ['walking', 'towards', 'running', 'water', 'intentions', 'bringing', 'others', 'sea', 'sand', 'grinds', 'skin', 'goodbye', 'goodbye', 'wetness', 'conquers', 'truth', 'allowing', 'lungs', 'free', 'fishing']
+ПОСЛЕ СТЕММИНГА: ['walk', 'toward', 'run', 'water', 'intent', 'bring', 'other', 'sea', 'sand', 'grind', 'skin', 'goodby', 'goodby', 'wet', 'conquer', 'truth', 'allow', 'lung', 'free', 'fish']
+
+Результат обработки:
+8. Green Day - 1,000 Hours
+ИСХОДНЫЙ ТЕКСТ: Starlit night The moon is shining bright You are the one I need Up at your window I see a shadow Silhouette of your grace Here's this flower I picked for all the hours That you've  ...
+ПОСЛЕ ОЧИСТКИ: starlit night the moon is shining bright you are the one i need up at your window i see a shadow silhouette of your grace heres this flower i picked for all the hours that youve sp ...
+ТОКЕНЫ: ['starlit', 'night', 'the', 'moon', 'is', 'shining', 'bright', 'you', 'are', 'the', 'one', 'i', 'need', 'up', 'at', 'your', 'window', 'i', 'see', 'a']
+БЕЗ СТОП-СЛОВ: ['starlit', 'night', 'moon', 'shining', 'bright', 'one', 'need', 'window', 'see', 'shadow', 'silhouette', 'grace', 'heres', 'flower', 'picked', 'hours', 'youve', 'spent', 'one', 'love']
+ПОСЛЕ СТЕММИНГА: ['starlit', 'night', 'moon', 'shine', 'bright', 'one', 'need', 'window', 'see', 'shadow', 'silhouett', 'grace', 'here', 'flower', 'pick', 'hour', 'youv', 'spent', 'one', 'love']
+
+Результат обработки:
+9. Dropkick Murphys - 10 Years Of Service
+ИСХОДНЫЙ ТЕКСТ: The status of our future in both past and present time, Is relegated to a member of a higher class than mine. To Determine and direct the lives of family men who bear the burden Of ...
+ПОСЛЕ ОЧИСТКИ: the status of our future in both past and present time is relegated to a member of a higher class than mine to determine and direct the lives of family men who bear the burden of l ...
+ТОКЕНЫ: ['the', 'status', 'of', 'our', 'future', 'in', 'both', 'past', 'and', 'present', 'time', 'is', 'relegated', 'to', 'a', 'member', 'of', 'a', 'higher', 'class']
+БЕЗ СТОП-СЛОВ: ['status', 'future', 'past', 'present', 'time', 'relegated', 'member', 'higher', 'class', 'mine', 'determine', 'direct', 'lives', 'family', 'men', 'bear', 'burden', 'living', 'standard', 'doesnt']
+ПОСЛЕ СТЕММИНГА: ['statu', 'futur', 'past', 'present', 'time', 'releg', 'member', 'higher', 'class', 'mine', 'determin', 'direct', 'live', 'famili', 'men', 'bear', 'burden', 'live', 'standard', 'doesnt']
+
+Результат обработки:
+10. Die Toten Hosen - 1000 Gute Grunde
+ИСХОДНЫЙ ТЕКСТ: Hohe Berge, weite Täler Klare Flüsse, blaue Seen Dazu ein paar Naturschutzgebiete Alles wunderschön  Wir lieben unser Land  Totale Pflichterfüllung Ordnung und Sauberkeit Alles läu ...
+ПОСЛЕ ОЧИСТКИ: hohe berge weite t ler klare fl sse blaue seen dazu ein paar naturschutzgebiete alles wundersch n wir lieben unser land totale pflichterf llung ordnung und sauberkeit alles l uft h ...
+ТОКЕНЫ: ['hohe', 'berge', 'weite', 't', 'ler', 'klare', 'fl', 'sse', 'blaue', 'seen', 'dazu', 'ein', 'paar', 'naturschutzgebiete', 'alles', 'wundersch', 'n', 'wir', 'lieben', 'unser']
+БЕЗ СТОП-СЛОВ: ['hohe', 'berge', 'weite', 'ler', 'klare', 'fl', 'sse', 'blaue', 'seen', 'paar', 'naturschutzgebiete', 'wundersch', 'lieben', 'land', 'totale', 'pflichterf', 'llung', 'ordnung', 'sauberkeit', 'uft']
+ПОСЛЕ СТЕММИНГА: ['hohe', 'berg', 'weit', 'ler', 'klare', 'fl', 'sse', 'blaue', 'seen', 'paar', 'naturschutzgebiet', 'wundersch', 'lieben', 'land', 'total', 'pflichterf', 'llung', 'ordnung', 'sauberkeit', 'uft']
+
+Результат обработки:
+11. Authority Zero - 12:34
+ИСХОДНЫЙ ТЕКСТ: What you waiting for? What you waiting for?  Still pending and wishing now on every star in the sky That everything would be alright Falling down to your knees With promises that y ...
+ПОСЛЕ ОЧИСТКИ: what you waiting for what you waiting for still pending and wishing now on every star in the sky that everything would be alright falling down to your knees with promises that youd ...
+ТОКЕНЫ: ['what', 'you', 'waiting', 'for', 'what', 'you', 'waiting', 'for', 'still', 'pending', 'and', 'wishing', 'now', 'on', 'every', 'star', 'in', 'the', 'sky', 'that']
+БЕЗ СТОП-СЛОВ: ['waiting', 'waiting', 'still', 'pending', 'wishing', 'every', 'star', 'sky', 'everything', 'would', 'alright', 'falling', 'knees', 'promises', 'youd', 'intended', 'keep', 'good', 'words', 'speak']
+ПОСЛЕ СТЕММИНГА: ['wait', 'wait', 'still', 'pend', 'wish', 'everi', 'star', 'sky', 'everyth', 'would', 'alright', 'fall', 'knee', 'promis', 'youd', 'intend', 'keep', 'good', 'word', 'speak']
+
+Результат обработки:
+12. Minor Threat - 12XU
+ИСХОДНЫЙ ТЕКСТ: 1-2-X-you!  Saw you in a mag Kissing a man Saw you in a mag Kissing a man  Saw you in a mag Kissing a man Saw you in a mag Kissing a man yeah  Saw you in a mag Kissing a man Saw yo ...
+ПОСЛЕ ОЧИСТКИ: xyou saw you in a mag kissing a man saw you in a mag kissing a man saw you in a mag kissing a man saw you in a mag kissing a man yeah saw you in a mag kissing a man saw you in a ma ...
+ТОКЕНЫ: ['xyou', 'saw', 'you', 'in', 'a', 'mag', 'kissing', 'a', 'man', 'saw', 'you', 'in', 'a', 'mag', 'kissing', 'a', 'man', 'saw', 'you', 'in']
+БЕЗ СТОП-СЛОВ: ['xyou', 'saw', 'mag', 'kissing', 'saw', 'mag', 'kissing', 'saw', 'mag', 'kissing', 'saw', 'mag', 'kissing', 'yeah', 'saw', 'mag', 'kissing', 'saw', 'mag', 'kissing']
+ПОСЛЕ СТЕММИНГА: ['xyou', 'saw', 'mag', 'kiss', 'saw', 'mag', 'kiss', 'saw', 'mag', 'kiss', 'saw', 'mag', 'kiss', 'yeah', 'saw', 'mag', 'kiss', 'saw', 'mag', 'kiss']
+
+Результат обработки:
+13. Sum 41 - 13 Voices
+ИСХОДНЫЙ ТЕКСТ: Where do I begin? Is my story still untold? Left to be unwritten Like memories to unfold And I don't believe the truth It doesn't make me feel alive The truth's just overrated We'v ...
+ПОСЛЕ ОЧИСТКИ: where do i begin is my story still untold left to be unwritten like memories to unfold and i dont believe the truth it doesnt make me feel alive the truths just overrated weve all  ...
+ТОКЕНЫ: ['where', 'do', 'i', 'begin', 'is', 'my', 'story', 'still', 'untold', 'left', 'to', 'be', 'unwritten', 'like', 'memories', 'to', 'unfold', 'and', 'i', 'dont']
+БЕЗ СТОП-СЛОВ: ['begin', 'story', 'still', 'untold', 'left', 'unwritten', 'like', 'memories', 'unfold', 'dont', 'believe', 'truth', 'doesnt', 'make', 'feel', 'alive', 'truths', 'overrated', 'weve', 'got']
+ПОСЛЕ СТЕММИНГА: ['begin', 'stori', 'still', 'untold', 'left', 'unwritten', 'like', 'memori', 'unfold', 'dont', 'believ', 'truth', 'doesnt', 'make', 'feel', 'aliv', 'truth', 'overr', 'weve', 'got']
+
+Результат обработки:
+14. Television Personalities - 14th Floor
+ИСХОДНЫЙ ТЕКСТ: I'm looking down on London But there's little I can see 'cause I'm living so high up And it looks so small to me And I'm feeling so frustrated 'cause the lifts are out once more An ...
+ПОСЛЕ ОЧИСТКИ: im looking down on london but theres little i can see cause im living so high up and it looks so small to me and im feeling so frustrated cause the lifts are out once more and when ...
+ТОКЕНЫ: ['im', 'looking', 'down', 'on', 'london', 'but', 'theres', 'little', 'i', 'can', 'see', 'cause', 'im', 'living', 'so', 'high', 'up', 'and', 'it', 'looks']
+БЕЗ СТОП-СЛОВ: ['looking', 'london', 'theres', 'little', 'see', 'cause', 'living', 'high', 'looks', 'small', 'feeling', 'frustrated', 'cause', 'lifts', 'get', 'home', 'work', 'tonight', 'got', 'ta']
+ПОСЛЕ СТЕММИНГА: ['look', 'london', 'there', 'littl', 'see', 'caus', 'live', 'high', 'look', 'small', 'feel', 'frustrat', 'caus', 'lift', 'get', 'home', 'work', 'tonight', 'got', 'ta']
+
+Результат обработки:
+15. Bodyjar - 17 Years
+ИСХОДНЫЙ ТЕКСТ: Seen how you treat her Don't wanna turn out like you So well adjusted You leave me feeling confused  I've wasted The last seventeen years of my life I'm not going back But I'm not  ...
+ПОСЛЕ ОЧИСТКИ: seen how you treat her dont wanna turn out like you so well adjusted you leave me feeling confused ive wasted the last seventeen years of my life im not going back but im not gonna ...
+ТОКЕНЫ: ['seen', 'how', 'you', 'treat', 'her', 'dont', 'wan', 'na', 'turn', 'out', 'like', 'you', 'so', 'well', 'adjusted', 'you', 'leave', 'me', 'feeling', 'confused']
+БЕЗ СТОП-СЛОВ: ['seen', 'treat', 'dont', 'wan', 'na', 'turn', 'like', 'well', 'adjusted', 'leave', 'feeling', 'confused', 'ive', 'wasted', 'last', 'seventeen', 'years', 'life', 'going', 'back']
+ПОСЛЕ СТЕММИНГА: ['seen', 'treat', 'dont', 'wan', 'na', 'turn', 'like', 'well', 'adjust', 'leav', 'feel', 'confus', 'ive', 'wast', 'last', 'seventeen', 'year', 'life', 'go', 'back']
+
+Результат обработки:
+16. Social Distortion - 1945
+ИСХОДНЫЙ ТЕКСТ: Atom bomb, TNT New disease, poor city Flying over Hiroshima, 1945 The city looks small from way up here I wonder who'll survive   Atom bomb, TNT New disease, poor city A blinding f ...
+ПОСЛЕ ОЧИСТКИ: atom bomb tnt new disease poor city flying over hiroshima the city looks small from way up here i wonder wholl survive atom bomb tnt new disease poor city a blinding flash hotter t ...
+ТОКЕНЫ: ['atom', 'bomb', 'tnt', 'new', 'disease', 'poor', 'city', 'flying', 'over', 'hiroshima', 'the', 'city', 'looks', 'small', 'from', 'way', 'up', 'here', 'i', 'wonder']
+БЕЗ СТОП-СЛОВ: ['atom', 'bomb', 'tnt', 'new', 'disease', 'poor', 'city', 'flying', 'hiroshima', 'city', 'looks', 'small', 'way', 'wonder', 'wholl', 'survive', 'atom', 'bomb', 'tnt', 'new']
+ПОСЛЕ СТЕММИНГА: ['atom', 'bomb', 'tnt', 'new', 'diseas', 'poor', 'citi', 'fli', 'hiroshima', 'citi', 'look', 'small', 'way', 'wonder', 'wholl', 'surviv', 'atom', 'bomb', 'tnt', 'new']
+
+Результат обработки:
+17. Iggy & the Stooges - 1969
+ИСХОДНЫЙ ТЕКСТ: Well it's 1969 OK all across the USA It's another year for me and you Another year with nothing to do Last year I was twenty one I didn't have a lot of fun And now I'm gonna be twe ...
+ПОСЛЕ ОЧИСТКИ: well its ok all across the usa its another year for me and you another year with nothing to do last year i was twenty one i didnt have a lot of fun and now im gonna be twenty two i ...
+ТОКЕНЫ: ['well', 'its', 'ok', 'all', 'across', 'the', 'usa', 'its', 'another', 'year', 'for', 'me', 'and', 'you', 'another', 'year', 'with', 'nothing', 'to', 'do']
+БЕЗ СТОП-СЛОВ: ['well', 'ok', 'across', 'usa', 'another', 'year', 'another', 'year', 'nothing', 'last', 'year', 'twenty', 'one', 'didnt', 'lot', 'fun', 'gon', 'na', 'twenty', 'two']
+ПОСЛЕ СТЕММИНГА: ['well', 'ok', 'across', 'usa', 'anoth', 'year', 'anoth', 'year', 'noth', 'last', 'year', 'twenti', 'one', 'didnt', 'lot', 'fun', 'gon', 'na', 'twenti', 'two']
+
+Результат обработки:
+18. The Clash - 1977
+ИСХОДНЫЙ ТЕКСТ: In 1977 I hope I go to heaven Cause I been too long on the dole And I can't work at all  Danger stranger You better paint your face No Elvis, Beatles, or the Rolling Stones In 1977 ...
+ПОСЛЕ ОЧИСТКИ: in i hope i go to heaven cause i been too long on the dole and i cant work at all danger stranger you better paint your face no elvis beatles or the rolling stones in in knives in  ...
+ТОКЕНЫ: ['in', 'i', 'hope', 'i', 'go', 'to', 'heaven', 'cause', 'i', 'been', 'too', 'long', 'on', 'the', 'dole', 'and', 'i', 'cant', 'work', 'at']
+БЕЗ СТОП-СЛОВ: ['hope', 'go', 'heaven', 'cause', 'long', 'dole', 'cant', 'work', 'danger', 'stranger', 'better', 'paint', 'face', 'elvis', 'beatles', 'rolling', 'stones', 'knives', 'west', 'eleven']
+ПОСЛЕ СТЕММИНГА: ['hope', 'go', 'heaven', 'caus', 'long', 'dole', 'cant', 'work', 'danger', 'stranger', 'better', 'paint', 'face', 'elvi', 'beatl', 'roll', 'stone', 'knive', 'west', 'eleven']
+
+Результат обработки:
+19. Bowling for Soup - 1985
+ИСХОДНЫЙ ТЕКСТ: Woohoo Woohoo  Debbie just hit the wall She never had it all One Prozac a day Husbands a CPA Her dreams went out the door When she turned twenty four Only been with one man What ha ...
+ПОСЛЕ ОЧИСТКИ: woohoo woohoo debbie just hit the wall she never had it all one prozac a day husbands a cpa her dreams went out the door when she turned twenty four only been with one man what hap ...
+ТОКЕНЫ: ['woohoo', 'woohoo', 'debbie', 'just', 'hit', 'the', 'wall', 'she', 'never', 'had', 'it', 'all', 'one', 'prozac', 'a', 'day', 'husbands', 'a', 'cpa', 'her']
+БЕЗ СТОП-СЛОВ: ['woohoo', 'woohoo', 'debbie', 'hit', 'wall', 'never', 'one', 'prozac', 'day', 'husbands', 'cpa', 'dreams', 'went', 'door', 'turned', 'twenty', 'four', 'one', 'happened', 'plan']
+ПОСЛЕ СТЕММИНГА: ['woohoo', 'woohoo', 'debbi', 'hit', 'wall', 'never', 'one', 'prozac', 'day', 'husband', 'cpa', 'dream', 'went', 'door', 'turn', 'twenti', 'four', 'one', 'happen', 'plan']
+
+Результат обработки:
+20. Die Ärzte - 2000 Mädchen
+ИСХОДНЫЙ ТЕКСТ: Wumme, Wumme, Wumme, Wumme, Wumme, Wumme  Ich ruf' Dich an so oft ich kann Ich flüster' in Dein Ohr, ohoh Ich kenn' nur Deine Stimme und den Rest stell' ich mir vor, ohoh  Ich will ...
+ПОСЛЕ ОЧИСТКИ: wumme wumme wumme wumme wumme wumme ich ruf dich an so oft ich kann ich fl ster in dein ohr ohoh ich kenn nur deine stimme und den rest stell ich mir vor ohoh ich will genau jetzt  ...
+ТОКЕНЫ: ['wumme', 'wumme', 'wumme', 'wumme', 'wumme', 'wumme', 'ich', 'ruf', 'dich', 'an', 'so', 'oft', 'ich', 'kann', 'ich', 'fl', 'ster', 'in', 'dein', 'ohr']
+БЕЗ СТОП-СЛОВ: ['wumme', 'wumme', 'wumme', 'wumme', 'wumme', 'wumme', 'ruf', 'oft', 'fl', 'ster', 'ohr', 'ohoh', 'kenn', 'stimme', 'rest', 'stell', 'ohoh', 'genau', 'minuten', 'viele']
+ПОСЛЕ СТЕММИНГА: ['wumm', 'wumm', 'wumm', 'wumm', 'wumm', 'wumm', 'ruf', 'oft', 'fl', 'ster', 'ohr', 'ohoh', 'kenn', 'stimm', 'rest', 'stell', 'ohoh', 'genau', 'minuten', 'viel']
+
+Результат обработки:
+21. Green Day - 21 Guns [Live]
+ИСХОДНЫЙ ТЕКСТ: Do you know what's worth fighting for, When it's not worth dying for? Does it take your breath away And you feel yourself suffocating? Does the pain weigh out the pride? And you lo ...
+ПОСЛЕ ОЧИСТКИ: do you know whats worth fighting for when its not worth dying for does it take your breath away and you feel yourself suffocating does the pain weigh out the pride and you look for ...
+ТОКЕНЫ: ['do', 'you', 'know', 'whats', 'worth', 'fighting', 'for', 'when', 'its', 'not', 'worth', 'dying', 'for', 'does', 'it', 'take', 'your', 'breath', 'away', 'and']
+БЕЗ СТОП-СЛОВ: ['know', 'whats', 'worth', 'fighting', 'worth', 'dying', 'take', 'breath', 'away', 'feel', 'suffocating', 'pain', 'weigh', 'pride', 'look', 'place', 'hide', 'someone', 'break', 'heart']
+ПОСЛЕ СТЕММИНГА: ['know', 'what', 'worth', 'fight', 'worth', 'die', 'take', 'breath', 'away', 'feel', 'suffoc', 'pain', 'weigh', 'pride', 'look', 'place', 'hide', 'someon', 'break', 'heart']
+
+Результат обработки:
+22. Bad Religion - 21st Century (Digital Boy)
+ИСХОДНЫЙ ТЕКСТ: I can't believe it The way you look sometimes Like a trampled flag on a city street Oh yeah  And I don't want it The things you're offering me Symbolized barcode, quick I.D Oh yeah ...
+ПОСЛЕ ОЧИСТКИ: i cant believe it the way you look sometimes like a trampled flag on a city street oh yeah and i dont want it the things youre offering me symbolized barcode quick id oh yeah cause ...
+ТОКЕНЫ: ['i', 'cant', 'believe', 'it', 'the', 'way', 'you', 'look', 'sometimes', 'like', 'a', 'trampled', 'flag', 'on', 'a', 'city', 'street', 'oh', 'yeah', 'and']
+БЕЗ СТОП-СЛОВ: ['cant', 'believe', 'way', 'look', 'sometimes', 'like', 'trampled', 'flag', 'city', 'street', 'oh', 'yeah', 'dont', 'want', 'things', 'youre', 'offering', 'symbolized', 'barcode', 'quick']
+ПОСЛЕ СТЕММИНГА: ['cant', 'believ', 'way', 'look', 'sometim', 'like', 'trampl', 'flag', 'citi', 'street', 'oh', 'yeah', 'dont', 'want', 'thing', 'your', 'offer', 'symbol', 'barcod', 'quick']
+
+Результат обработки:
+23. Bad Religion - 21st Century Digital Boy
+ИСХОДНЫЙ ТЕКСТ: I can't believe it The way you look sometimes Like a trampled flag on a city street Oh yeah  And I don't want it The things you're offering me Symbolized barcode, quick I.D Oh yeah ...
+ПОСЛЕ ОЧИСТКИ: i cant believe it the way you look sometimes like a trampled flag on a city street oh yeah and i dont want it the things youre offering me symbolized barcode quick id oh yeah cause ...
+ТОКЕНЫ: ['i', 'cant', 'believe', 'it', 'the', 'way', 'you', 'look', 'sometimes', 'like', 'a', 'trampled', 'flag', 'on', 'a', 'city', 'street', 'oh', 'yeah', 'and']
+БЕЗ СТОП-СЛОВ: ['cant', 'believe', 'way', 'look', 'sometimes', 'like', 'trampled', 'flag', 'city', 'street', 'oh', 'yeah', 'dont', 'want', 'things', 'youre', 'offering', 'symbolized', 'barcode', 'quick']
+ПОСЛЕ СТЕММИНГА: ['cant', 'believ', 'way', 'look', 'sometim', 'like', 'trampl', 'flag', 'citi', 'street', 'oh', 'yeah', 'dont', 'want', 'thing', 'your', 'offer', 'symbol', 'barcod', 'quick']
+
+Результат обработки:
+24. The Rakes - 22 Grand Job
+ИСХОДНЫЙ ТЕКСТ: 22 grand job In the city it's alright 22 grand job In the city it's alright 22 grand job In the city that sounds nice, It's alright, it's alright In the city it's alright  Come fro ...
+ПОСЛЕ ОЧИСТКИ: grand job in the city its alright grand job in the city its alright grand job in the city that sounds nice its alright its alright in the city its alright come from the work looks  ...
+ТОКЕНЫ: ['grand', 'job', 'in', 'the', 'city', 'its', 'alright', 'grand', 'job', 'in', 'the', 'city', 'its', 'alright', 'grand', 'job', 'in', 'the', 'city', 'that']
+БЕЗ СТОП-СЛОВ: ['grand', 'job', 'city', 'alright', 'grand', 'job', 'city', 'alright', 'grand', 'job', 'city', 'sounds', 'nice', 'alright', 'alright', 'city', 'alright', 'come', 'work', 'looks']
+ПОСЛЕ СТЕММИНГА: ['grand', 'job', 'citi', 'alright', 'grand', 'job', 'citi', 'alright', 'grand', 'job', 'citi', 'sound', 'nice', 'alright', 'alright', 'citi', 'alright', 'come', 'work', 'look']
+
+Результат обработки:
+25. 28 Days - 28 Days
+ИСХОДНЫЙ ТЕКСТ: Right, that's all it is right  Two eight days in the mother fucking house  You know you get fresh within the stomach without  Its like D.O.P.E and my name is Jay  But you can call  ...
+ПОСЛЕ ОЧИСТКИ: right thats all it is right two eight days in the mother fucking house you know you get fresh within the stomach without its like dope and my name is jay but you can call me super  ...
+ТОКЕНЫ: ['right', 'thats', 'all', 'it', 'is', 'right', 'two', 'eight', 'days', 'in', 'the', 'mother', 'fucking', 'house', 'you', 'know', 'you', 'get', 'fresh', 'within']
+БЕЗ СТОП-СЛОВ: ['right', 'thats', 'right', 'two', 'eight', 'days', 'mother', 'fucking', 'house', 'know', 'get', 'fresh', 'within', 'stomach', 'without', 'like', 'dope', 'name', 'jay', 'call']
+ПОСЛЕ СТЕММИНГА: ['right', 'that', 'right', 'two', 'eight', 'day', 'mother', 'fuck', 'hous', 'know', 'get', 'fresh', 'within', 'stomach', 'without', 'like', 'dope', 'name', 'jay', 'call']
+
+Результат обработки:
+26. Slightly Stoopid - 2AM
+ИСХОДНЫЙ ТЕКСТ: Two in the morning, police knockin' at my door, what for?  Never know the reasons they be coming packin' And then they're coming through I tell them "He just kick down my door" Eve ...
+ПОСЛЕ ОЧИСТКИ: two in the morning police knockin at my door what for never know the reasons they be coming packin and then theyre coming through i tell them he just kick down my door even though  ...
+ТОКЕНЫ: ['two', 'in', 'the', 'morning', 'police', 'knockin', 'at', 'my', 'door', 'what', 'for', 'never', 'know', 'the', 'reasons', 'they', 'be', 'coming', 'packin', 'and']
+БЕЗ СТОП-СЛОВ: ['two', 'morning', 'police', 'knockin', 'door', 'never', 'know', 'reasons', 'coming', 'packin', 'theyre', 'coming', 'tell', 'kick', 'door', 'even', 'though', 'floor', 'gun', 'head']
+ПОСЛЕ СТЕММИНГА: ['two', 'morn', 'polic', 'knockin', 'door', 'never', 'know', 'reason', 'come', 'packin', 'theyr', 'come', 'tell', 'kick', 'door', 'even', 'though', 'floor', 'gun', 'head']
+
+Результат обработки:
+27. Pere Ubu - 30 Seconds Over Tokyo
+ИСХОДНЫЙ ТЕКСТ: Flew off early in the haze of dawn In a metal dragon locked in time Skimming waves of an underground sea In some kind of a dream world fantasy  Sun a hot circle on a canopy '25 a r ...
+ПОСЛЕ ОЧИСТКИ: flew off early in the haze of dawn in a metal dragon locked in time skimming waves of an underground sea in some kind of a dream world fantasy sun a hot circle on a canopy a racing ...
+ТОКЕНЫ: ['flew', 'off', 'early', 'in', 'the', 'haze', 'of', 'dawn', 'in', 'a', 'metal', 'dragon', 'locked', 'in', 'time', 'skimming', 'waves', 'of', 'an', 'underground']
+БЕЗ СТОП-СЛОВ: ['flew', 'early', 'haze', 'dawn', 'metal', 'dragon', 'locked', 'time', 'skimming', 'waves', 'underground', 'sea', 'kind', 'dream', 'world', 'fantasy', 'sun', 'hot', 'circle', 'canopy']
+ПОСЛЕ СТЕММИНГА: ['flew', 'earli', 'haze', 'dawn', 'metal', 'dragon', 'lock', 'time', 'skim', 'wave', 'underground', 'sea', 'kind', 'dream', 'world', 'fantasi', 'sun', 'hot', 'circl', 'canopi']
+
+Результат обработки:
+28. FIDLAR - 40 Oz On Repeat
+ИСХОДНЫЙ ТЕКСТ: I don’t know why it’s so difficult for me To talk to somebody I don’t know Well I’ve tried to ask you out about a thousand times In my head, you just always say no ... ...
+ПОСЛЕ ОЧИСТКИ: i don t know why it s so difficult for me to talk to somebody i don t know well i ve tried to ask you out about a thousand times in my head you just always say no ...
+ТОКЕНЫ: ['i', 'don', 't', 'know', 'why', 'it', 's', 'so', 'difficult', 'for', 'me', 'to', 'talk', 'to', 'somebody', 'i', 'don', 't', 'know', 'well']
+БЕЗ СТОП-СЛОВ: ['know', 'difficult', 'talk', 'somebody', 'know', 'well', 'tried', 'ask', 'thousand', 'times', 'head', 'always', 'say']
+ПОСЛЕ СТЕММИНГА: ['know', 'difficult', 'talk', 'somebodi', 'know', 'well', 'tri', 'ask', 'thousand', 'time', 'head', 'alway', 'say']
+
+Результат обработки:
+29. Sublime - 40 OZ to Freedom
+ИСХОДНЫЙ ТЕКСТ: You've got your hair permed You've got your red dress on Screamin' that second gear was such a turn on And the fog forming on my window tells me that the morning here And you'll be ...
+ПОСЛЕ ОЧИСТКИ: youve got your hair permed youve got your red dress on screamin that second gear was such a turn on and the fog forming on my window tells me that the morning here and youll be gon ...
+ТОКЕНЫ: ['youve', 'got', 'your', 'hair', 'permed', 'youve', 'got', 'your', 'red', 'dress', 'on', 'screamin', 'that', 'second', 'gear', 'was', 'such', 'a', 'turn', 'on']
+БЕЗ СТОП-СЛОВ: ['youve', 'got', 'hair', 'permed', 'youve', 'got', 'red', 'dress', 'screamin', 'second', 'gear', 'turn', 'fog', 'forming', 'window', 'tells', 'morning', 'youll', 'gone', 'long']
+ПОСЛЕ СТЕММИНГА: ['youv', 'got', 'hair', 'perm', 'youv', 'got', 'red', 'dress', 'screamin', 'second', 'gear', 'turn', 'fog', 'form', 'window', 'tell', 'morn', 'youll', 'gone', 'long']
+
+Результат обработки:
+30. FIDLAR - 40 Oz. On Repeat
+ИСХОДНЫЙ ТЕКСТ: I don’t know why it’s so difficult for me To talk to somebody I don’t know Well I’ve tried to ask you out about a thousand times In my head, you just always say no ... ...
+ПОСЛЕ ОЧИСТКИ: i don t know why it s so difficult for me to talk to somebody i don t know well i ve tried to ask you out about a thousand times in my head you just always say no ...
+ТОКЕНЫ: ['i', 'don', 't', 'know', 'why', 'it', 's', 'so', 'difficult', 'for', 'me', 'to', 'talk', 'to', 'somebody', 'i', 'don', 't', 'know', 'well']
+БЕЗ СТОП-СЛОВ: ['know', 'difficult', 'talk', 'somebody', 'know', 'well', 'tried', 'ask', 'thousand', 'times', 'head', 'always', 'say']
+ПОСЛЕ СТЕММИНГА: ['know', 'difficult', 'talk', 'somebodi', 'know', 'well', 'tri', 'ask', 'thousand', 'time', 'head', 'alway', 'say']
+
+Результат обработки:
+31. Sublime - 40 Oz. to Freedom
+ИСХОДНЫЙ ТЕКСТ: You've got your hair permed You've got your red dress on Screamin' that second gear was such a turn on And the fog forming on my window tells me that the morning's here And you'll  ...
+ПОСЛЕ ОЧИСТКИ: youve got your hair permed youve got your red dress on screamin that second gear was such a turn on and the fog forming on my window tells me that the mornings here and youll be go ...
+ТОКЕНЫ: ['youve', 'got', 'your', 'hair', 'permed', 'youve', 'got', 'your', 'red', 'dress', 'on', 'screamin', 'that', 'second', 'gear', 'was', 'such', 'a', 'turn', 'on']
+БЕЗ СТОП-СЛОВ: ['youve', 'got', 'hair', 'permed', 'youve', 'got', 'red', 'dress', 'screamin', 'second', 'gear', 'turn', 'fog', 'forming', 'window', 'tells', 'mornings', 'youll', 'gone', 'long']
+ПОСЛЕ СТЕММИНГА: ['youv', 'got', 'hair', 'perm', 'youv', 'got', 'red', 'dress', 'screamin', 'second', 'gear', 'turn', 'fog', 'form', 'window', 'tell', 'morn', 'youll', 'gone', 'long']
+
+Результат обработки:
+32. Sublime - 40oz to Freedom
+ИСХОДНЫЙ ТЕКСТ: You've got your hair permed You've got your red dress on Screamin' that second gear was such a turn on And the fog forming on my window tells me that the morning's here And you'll  ...
+ПОСЛЕ ОЧИСТКИ: youve got your hair permed youve got your red dress on screamin that second gear was such a turn on and the fog forming on my window tells me that the mornings here and youll be go ...
+ТОКЕНЫ: ['youve', 'got', 'your', 'hair', 'permed', 'youve', 'got', 'your', 'red', 'dress', 'on', 'screamin', 'that', 'second', 'gear', 'was', 'such', 'a', 'turn', 'on']
+БЕЗ СТОП-СЛОВ: ['youve', 'got', 'hair', 'permed', 'youve', 'got', 'red', 'dress', 'screamin', 'second', 'gear', 'turn', 'fog', 'forming', 'window', 'tells', 'mornings', 'youll', 'gone', 'long']
+ПОСЛЕ СТЕММИНГА: ['youv', 'got', 'hair', 'perm', 'youv', 'got', 'red', 'dress', 'screamin', 'second', 'gear', 'turn', 'fog', 'form', 'window', 'tell', 'morn', 'youll', 'gone', 'long']
+
+Результат обработки:
+33. FIDLAR - 40oz. on Repeat
+ИСХОДНЫЙ ТЕКСТ: I don’t know why it’s so difficult for me To talk to somebody I don’t know Well I’ve tried to ask you out about a thousand times In my head, you just always say no ... ...
+ПОСЛЕ ОЧИСТКИ: i don t know why it s so difficult for me to talk to somebody i don t know well i ve tried to ask you out about a thousand times in my head you just always say no ...
+ТОКЕНЫ: ['i', 'don', 't', 'know', 'why', 'it', 's', 'so', 'difficult', 'for', 'me', 'to', 'talk', 'to', 'somebody', 'i', 'don', 't', 'know', 'well']
+БЕЗ СТОП-СЛОВ: ['know', 'difficult', 'talk', 'somebody', 'know', 'well', 'tried', 'ask', 'thousand', 'times', 'head', 'always', 'say']
+ПОСЛЕ СТЕММИНГА: ['know', 'difficult', 'talk', 'somebodi', 'know', 'well', 'tri', 'ask', 'thousand', 'time', 'head', 'alway', 'say']
+
+Результат обработки:
+34. Sublime - 40oz. To Freedom
+ИСХОДНЫЙ ТЕКСТ: You've got your hair permed You've got your red dress on Screamin' that second gear was such a turn on And the fog forming on my window tells me that the morning here And you'll be ...
+ПОСЛЕ ОЧИСТКИ: youve got your hair permed youve got your red dress on screamin that second gear was such a turn on and the fog forming on my window tells me that the morning here and youll be gon ...
+ТОКЕНЫ: ['youve', 'got', 'your', 'hair', 'permed', 'youve', 'got', 'your', 'red', 'dress', 'on', 'screamin', 'that', 'second', 'gear', 'was', 'such', 'a', 'turn', 'on']
+БЕЗ СТОП-СЛОВ: ['youve', 'got', 'hair', 'permed', 'youve', 'got', 'red', 'dress', 'screamin', 'second', 'gear', 'turn', 'fog', 'forming', 'window', 'tells', 'morning', 'youll', 'gone', 'long']
+ПОСЛЕ СТЕММИНГА: ['youv', 'got', 'hair', 'perm', 'youv', 'got', 'red', 'dress', 'screamin', 'second', 'gear', 'turn', 'fog', 'form', 'window', 'tell', 'morn', 'youll', 'gone', 'long']
+
+Результат обработки:
+35. X - 4th of July
+ИСХОДНЫЙ ТЕКСТ: She's waitin' for me When I get home from work Oh, but things ain't just the same She turns out the light And cries in the dark Won't answer when I call her name   On the stairs I  ...
+ПОСЛЕ ОЧИСТКИ: shes waitin for me when i get home from work oh but things aint just the same she turns out the light and cries in the dark wont answer when i call her name on the stairs i smoke a ...
+ТОКЕНЫ: ['shes', 'waitin', 'for', 'me', 'when', 'i', 'get', 'home', 'from', 'work', 'oh', 'but', 'things', 'aint', 'just', 'the', 'same', 'she', 'turns', 'out']
+БЕЗ СТОП-СЛОВ: ['shes', 'waitin', 'get', 'home', 'work', 'oh', 'things', 'aint', 'turns', 'light', 'cries', 'dark', 'wont', 'answer', 'call', 'name', 'stairs', 'smoke', 'cigarette', 'alone']
+ПОСЛЕ СТЕММИНГА: ['she', 'waitin', 'get', 'home', 'work', 'oh', 'thing', 'aint', 'turn', 'light', 'cri', 'dark', 'wont', 'answer', 'call', 'name', 'stair', 'smoke', 'cigarett', 'alon']
+
+Результат обработки:
+36. The Stranglers - 5 Minutes
+ИСХОДНЫЙ ТЕКСТ: I need a dream where I can live what I said I need a place where I can put my head I need a whole where I'll find darkness now And if you hassle me mister I might just Loose my hea ...
+ПОСЛЕ ОЧИСТКИ: i need a dream where i can live what i said i need a place where i can put my head i need a whole where ill find darkness now and if you hassle me mister i might just loose my head ...
+ТОКЕНЫ: ['i', 'need', 'a', 'dream', 'where', 'i', 'can', 'live', 'what', 'i', 'said', 'i', 'need', 'a', 'place', 'where', 'i', 'can', 'put', 'my']
+БЕЗ СТОП-СЛОВ: ['need', 'dream', 'live', 'said', 'need', 'place', 'put', 'head', 'need', 'whole', 'ill', 'find', 'darkness', 'hassle', 'mister', 'might', 'loose', 'head', 'five', 'minutes']
+ПОСЛЕ СТЕММИНГА: ['need', 'dream', 'live', 'said', 'need', 'place', 'put', 'head', 'need', 'whole', 'ill', 'find', 'dark', 'hassl', 'mister', 'might', 'loos', 'head', 'five', 'minut']
+
+Результат обработки:
+37. Down by Law - 500 Miles
+ИСХОДНЫЙ ТЕКСТ: When I wake up, yeah I know I'm gonna be I'm gonna be the man who wakes up next to you When I go out, yeah I know I'm gonna be I'm gonna be the man who goes along with you  And if  ...
+ПОСЛЕ ОЧИСТКИ: when i wake up yeah i know im gonna be im gonna be the man who wakes up next to you when i go out yeah i know im gonna be im gonna be the man who goes along with you and if i get d ...
+ТОКЕНЫ: ['when', 'i', 'wake', 'up', 'yeah', 'i', 'know', 'im', 'gon', 'na', 'be', 'im', 'gon', 'na', 'be', 'the', 'man', 'who', 'wakes', 'up']
+БЕЗ СТОП-СЛОВ: ['wake', 'yeah', 'know', 'gon', 'na', 'gon', 'na', 'wakes', 'next', 'go', 'yeah', 'know', 'gon', 'na', 'gon', 'na', 'goes', 'along', 'get', 'drunk']
+ПОСЛЕ СТЕММИНГА: ['wake', 'yeah', 'know', 'gon', 'na', 'gon', 'na', 'wake', 'next', 'go', 'yeah', 'know', 'gon', 'na', 'gon', 'na', 'goe', 'along', 'get', 'drunk']
+
+Результат обработки:
+38. Ramones - 7 & 7 Is
+ИСХОДНЫЙ ТЕКСТ: When I was a boy I thought about the times I'd be a man I'd sit inside a bottle and pretend that I was in a can In my lonely room I'd sit my mind in an ice cream cone You can throw ...
+ПОСЛЕ ОЧИСТКИ: when i was a boy i thought about the times id be a man id sit inside a bottle and pretend that i was in a can in my lonely room id sit my mind in an ice cream cone you can throw me ...
+ТОКЕНЫ: ['when', 'i', 'was', 'a', 'boy', 'i', 'thought', 'about', 'the', 'times', 'id', 'be', 'a', 'man', 'id', 'sit', 'inside', 'a', 'bottle', 'and']
+БЕЗ СТОП-СЛОВ: ['boy', 'thought', 'times', 'id', 'id', 'sit', 'inside', 'bottle', 'pretend', 'lonely', 'room', 'id', 'sit', 'mind', 'ice', 'cream', 'cone', 'throw', 'wan', 'na']
+ПОСЛЕ СТЕММИНГА: ['boy', 'thought', 'time', 'id', 'id', 'sit', 'insid', 'bottl', 'pretend', 'lone', 'room', 'id', 'sit', 'mind', 'ice', 'cream', 'cone', 'throw', 'wan', 'na']
+
+Результат обработки:
+39. Ramones - 7 and 7 Is
+ИСХОДНЫЙ ТЕКСТ: When I was a boy I thought about the times I'd be a man I'd sit inside a bottle and pretend that I was in a can In my lonely room I'd sit my mind in an ice cream cone You can throw ...
+ПОСЛЕ ОЧИСТКИ: when i was a boy i thought about the times id be a man id sit inside a bottle and pretend that i was in a can in my lonely room id sit my mind in an ice cream cone you can throw me ...
+ТОКЕНЫ: ['when', 'i', 'was', 'a', 'boy', 'i', 'thought', 'about', 'the', 'times', 'id', 'be', 'a', 'man', 'id', 'sit', 'inside', 'a', 'bottle', 'and']
+БЕЗ СТОП-СЛОВ: ['boy', 'thought', 'times', 'id', 'id', 'sit', 'inside', 'bottle', 'pretend', 'lonely', 'room', 'id', 'sit', 'mind', 'ice', 'cream', 'cone', 'throw', 'wan', 'na']
+ПОСЛЕ СТЕММИНГА: ['boy', 'thought', 'time', 'id', 'id', 'sit', 'insid', 'bottl', 'pretend', 'lone', 'room', 'id', 'sit', 'mind', 'ice', 'cream', 'cone', 'throw', 'wan', 'na']
+
+Результат обработки:
+40. Goldfinger - 99 Red Balloons
+ИСХОДНЫЙ ТЕКСТ: You and I in a little toy shop Buy a bag of balloons with the money weÂ´ve got Set them free at the break of dawn Till one by one they were gone Back at base, sparks in the softwar ...
+ПОСЛЕ ОЧИСТКИ: you and i in a little toy shop buy a bag of balloons with the money we ve got set them free at the break of dawn till one by one they were gone back at base sparks in the software  ...
+ТОКЕНЫ: ['you', 'and', 'i', 'in', 'a', 'little', 'toy', 'shop', 'buy', 'a', 'bag', 'of', 'balloons', 'with', 'the', 'money', 'we', 've', 'got', 'set']
+БЕЗ СТОП-СЛОВ: ['little', 'toy', 'shop', 'buy', 'bag', 'balloons', 'money', 'got', 'set', 'free', 'break', 'dawn', 'till', 'one', 'one', 'gone', 'back', 'base', 'sparks', 'software']
+ПОСЛЕ СТЕММИНГА: ['littl', 'toy', 'shop', 'buy', 'bag', 'balloon', 'money', 'got', 'set', 'free', 'break', 'dawn', 'till', 'one', 'one', 'gone', 'back', 'base', 'spark', 'softwar']
+
+Результат обработки:
+41. Gluecifer - A Call from the Other Side
+ИСХОДНЫЙ ТЕКСТ: Come on and get it while it's here coz it's running out and you're in a rush Don't want to get it over there, want to get it here but you ain't the first Come on and get it from me ...
+ПОСЛЕ ОЧИСТКИ: come on and get it while its here coz its running out and youre in a rush dont want to get it over there want to get it here but you aint the first come on and get it from me come  ...
+ТОКЕНЫ: ['come', 'on', 'and', 'get', 'it', 'while', 'its', 'here', 'coz', 'its', 'running', 'out', 'and', 'youre', 'in', 'a', 'rush', 'dont', 'want', 'to']
+БЕЗ СТОП-СЛОВ: ['come', 'get', 'coz', 'running', 'youre', 'rush', 'dont', 'want', 'get', 'want', 'get', 'aint', 'first', 'come', 'get', 'come', 'get', 'fast', 'come', 'get']
+ПОСЛЕ СТЕММИНГА: ['come', 'get', 'coz', 'run', 'your', 'rush', 'dont', 'want', 'get', 'want', 'get', 'aint', 'first', 'come', 'get', 'come', 'get', 'fast', 'come', 'get']
+
+Результат обработки:
+42. Buzzcocks - A Different Kind of Tension
+ИСХОДНЫЙ ТЕКСТ: Wait here, go there Come in, stay out Be yourself, be someone else Obey the law, break the law  Be ambitious, be modest Plan ahead, be spontaneous Decide for yourself, listen to ot ...
+ПОСЛЕ ОЧИСТКИ: wait here go there come in stay out be yourself be someone else obey the law break the law be ambitious be modest plan ahead be spontaneous decide for yourself listen to others sav ...
+ТОКЕНЫ: ['wait', 'here', 'go', 'there', 'come', 'in', 'stay', 'out', 'be', 'yourself', 'be', 'someone', 'else', 'obey', 'the', 'law', 'break', 'the', 'law', 'be']
+БЕЗ СТОП-СЛОВ: ['wait', 'go', 'come', 'stay', 'someone', 'else', 'obey', 'law', 'break', 'law', 'ambitious', 'modest', 'plan', 'ahead', 'spontaneous', 'decide', 'listen', 'others', 'save', 'money']
+ПОСЛЕ СТЕММИНГА: ['wait', 'go', 'come', 'stay', 'someon', 'els', 'obey', 'law', 'break', 'law', 'ambiti', 'modest', 'plan', 'ahead', 'spontan', 'decid', 'listen', 'other', 'save', 'money']
+
+Результат обработки:
+43. G.B.H. - A Fridge Too Far
+ИСХОДНЫЙ ТЕКСТ: I've seen the carnage that you've caused, Smelt the power you've absorbed. Been a witness to every crime, And I'm dissatisfied all the time. ... ...
+ПОСЛЕ ОЧИСТКИ: ive seen the carnage that youve caused smelt the power youve absorbed been a witness to every crime and im dissatisfied all the time ...
+ТОКЕНЫ: ['ive', 'seen', 'the', 'carnage', 'that', 'youve', 'caused', 'smelt', 'the', 'power', 'youve', 'absorbed', 'been', 'a', 'witness', 'to', 'every', 'crime', 'and', 'im']
+БЕЗ СТОП-СЛОВ: ['ive', 'seen', 'carnage', 'youve', 'caused', 'smelt', 'power', 'youve', 'absorbed', 'witness', 'every', 'crime', 'dissatisfied', 'time']
+ПОСЛЕ СТЕММИНГА: ['ive', 'seen', 'carnag', 'youv', 'caus', 'smelt', 'power', 'youv', 'absorb', 'wit', 'everi', 'crime', 'dissatisfi', 'time']
+
+Результат обработки:
+44. Baroness - A Horse Called Golgotha
+ИСХОДНЫЙ ТЕКСТ: Call the boy He's down the hallow Cull the tide Distill the rye  Now it's time for medication Stallions on the eiderdown  The stained horizon Ablaze with revolvers Stampedes and br ...
+ПОСЛЕ ОЧИСТКИ: call the boy hes down the hallow cull the tide distill the rye now its time for medication stallions on the eiderdown the stained horizon ablaze with revolvers stampedes and bridle ...
+ТОКЕНЫ: ['call', 'the', 'boy', 'hes', 'down', 'the', 'hallow', 'cull', 'the', 'tide', 'distill', 'the', 'rye', 'now', 'its', 'time', 'for', 'medication', 'stallions', 'on']
+БЕЗ СТОП-СЛОВ: ['call', 'boy', 'hes', 'hallow', 'cull', 'tide', 'distill', 'rye', 'time', 'medication', 'stallions', 'eiderdown', 'stained', 'horizon', 'ablaze', 'revolvers', 'stampedes', 'bridles', 'exorcise', 'family']
+ПОСЛЕ СТЕММИНГА: ['call', 'boy', 'he', 'hallow', 'cull', 'tide', 'distil', 'rye', 'time', 'medic', 'stallion', 'eiderdown', 'stain', 'horizon', 'ablaz', 'revolv', 'stamped', 'bridl', 'exorcis', 'famili']
+
+Результат обработки:
+45. The Weirdos - A Life of Crime
+ИСХОДНЫЙ ТЕКСТ: I don't wanna play aroun' no more  I see that black cross painted on your door  We was good friends for a long, long time  But baby you got hungry for a life of crime  Get the mess ...
+ПОСЛЕ ОЧИСТКИ: i dont wanna play aroun no more i see that black cross painted on your door we was good friends for a long long time but baby you got hungry for a life of crime get the message now ...
+ТОКЕНЫ: ['i', 'dont', 'wan', 'na', 'play', 'aroun', 'no', 'more', 'i', 'see', 'that', 'black', 'cross', 'painted', 'on', 'your', 'door', 'we', 'was', 'good']
+БЕЗ СТОП-СЛОВ: ['dont', 'wan', 'na', 'play', 'aroun', 'see', 'black', 'cross', 'painted', 'door', 'good', 'friends', 'long', 'long', 'time', 'baby', 'got', 'hungry', 'life', 'crime']
+ПОСЛЕ СТЕММИНГА: ['dont', 'wan', 'na', 'play', 'aroun', 'see', 'black', 'cross', 'paint', 'door', 'good', 'friend', 'long', 'long', 'time', 'babi', 'got', 'hungri', 'life', 'crime']
+
+Результат обработки:
+46. Titus Andronicus - A More Perfect Union
+ИСХОДНЫЙ ТЕКСТ: "Are we ready to go?"  "From whence shall we expect the approach of danger?  Shall some transatlantic giant step the earth and crush us at a blow?  Never! All the armies of Europe  ...
+ПОСЛЕ ОЧИСТКИ: are we ready to go from whence shall we expect the approach of danger shall some transatlantic giant step the earth and crush us at a blow never all the armies of europe and asia c ...
+ТОКЕНЫ: ['are', 'we', 'ready', 'to', 'go', 'from', 'whence', 'shall', 'we', 'expect', 'the', 'approach', 'of', 'danger', 'shall', 'some', 'transatlantic', 'giant', 'step', 'the']
+БЕЗ СТОП-СЛОВ: ['ready', 'go', 'whence', 'shall', 'expect', 'approach', 'danger', 'shall', 'transatlantic', 'giant', 'step', 'earth', 'crush', 'us', 'blow', 'never', 'armies', 'europe', 'asia', 'could']
+ПОСЛЕ СТЕММИНГА: ['readi', 'go', 'whenc', 'shall', 'expect', 'approach', 'danger', 'shall', 'transatlant', 'giant', 'step', 'earth', 'crush', 'us', 'blow', 'never', 'armi', 'europ', 'asia', 'could']
+
+Результат обработки:
+47. The Pogues - A Pair of Brown Eyes
+ИСХОДНЫЙ ТЕКСТ: One summer evening drunk to hell I stood there nearly lifeless An old man in the corner sang Where the water lilies grow And on the jukebox johnny sang About a thing called love An ...
+ПОСЛЕ ОЧИСТКИ: one summer evening drunk to hell i stood there nearly lifeless an old man in the corner sang where the water lilies grow and on the jukebox johnny sang about a thing called love an ...
+ТОКЕНЫ: ['one', 'summer', 'evening', 'drunk', 'to', 'hell', 'i', 'stood', 'there', 'nearly', 'lifeless', 'an', 'old', 'man', 'in', 'the', 'corner', 'sang', 'where', 'the']
+БЕЗ СТОП-СЛОВ: ['one', 'summer', 'evening', 'drunk', 'hell', 'stood', 'nearly', 'lifeless', 'old', 'corner', 'sang', 'water', 'lilies', 'grow', 'jukebox', 'johnny', 'sang', 'thing', 'called', 'love']
+ПОСЛЕ СТЕММИНГА: ['one', 'summer', 'even', 'drunk', 'hell', 'stood', 'nearli', 'lifeless', 'old', 'corner', 'sang', 'water', 'lili', 'grow', 'jukebox', 'johnni', 'sang', 'thing', 'call', 'love']
+
+Результат обработки:
+48. Silverstein - A Shipwreck In the Sand
+ИСХОДНЫЙ ТЕКСТ: Once upon a time, before the lakes and rivers were polluted Before the animals were poached to extinction And before man had destroyed the earth's atmosphere  There was a great shi ...
+ПОСЛЕ ОЧИСТКИ: once upon a time before the lakes and rivers were polluted before the animals were poached to extinction and before man had destroyed the earths atmosphere there was a great ship t ...
+ТОКЕНЫ: ['once', 'upon', 'a', 'time', 'before', 'the', 'lakes', 'and', 'rivers', 'were', 'polluted', 'before', 'the', 'animals', 'were', 'poached', 'to', 'extinction', 'and', 'before']
+БЕЗ СТОП-СЛОВ: ['upon', 'time', 'lakes', 'rivers', 'polluted', 'animals', 'poached', 'extinction', 'destroyed', 'earths', 'atmosphere', 'great', 'ship', 'vessel', 'venture', 'new', 'waters', 'find', 'new', 'resources']
+ПОСЛЕ СТЕММИНГА: ['upon', 'time', 'lake', 'river', 'pollut', 'anim', 'poach', 'extinct', 'destroy', 'earth', 'atmospher', 'great', 'ship', 'vessel', 'ventur', 'new', 'water', 'find', 'new', 'resourc']
+
+Результат обработки:
+49. Bad Religion - A Walk
+ИСХОДНЫЙ ТЕКСТ: I'm going for a walk Not the after dinner kind I'm gonna use my hands And I'm gonna use my mind  And who the hell are you to tell me what to do? You can't even tie your own haggard ...
+ПОСЛЕ ОЧИСТКИ: im going for a walk not the after dinner kind im gonna use my hands and im gonna use my mind and who the hell are you to tell me what to do you cant even tie your own haggard shoes ...
+ТОКЕНЫ: ['im', 'going', 'for', 'a', 'walk', 'not', 'the', 'after', 'dinner', 'kind', 'im', 'gon', 'na', 'use', 'my', 'hands', 'and', 'im', 'gon', 'na']
+БЕЗ СТОП-СЛОВ: ['going', 'walk', 'dinner', 'kind', 'gon', 'na', 'use', 'hands', 'gon', 'na', 'use', 'mind', 'hell', 'tell', 'cant', 'even', 'tie', 'haggard', 'shoes', 'closet']
+ПОСЛЕ СТЕММИНГА: ['go', 'walk', 'dinner', 'kind', 'gon', 'na', 'use', 'hand', 'gon', 'na', 'use', 'mind', 'hell', 'tell', 'cant', 'even', 'tie', 'haggard', 'shoe', 'closet']
+
+Результат обработки:
+50. Downtown Boys - A Wall
+ИСХОДНЫЙ ТЕКСТ: How much is enough? And who makes that call? How much is enough? And who makes that call? F*ck yeah  My public word (f*ck yeah) My private word (f*ck yeah) A public call (f*ck yeah ...
+ПОСЛЕ ОЧИСТКИ: how much is enough and who makes that call how much is enough and who makes that call fck yeah my public word fck yeah my private word fck yeah a public call fck yeah a private cal ...
+ТОКЕНЫ: ['how', 'much', 'is', 'enough', 'and', 'who', 'makes', 'that', 'call', 'how', 'much', 'is', 'enough', 'and', 'who', 'makes', 'that', 'call', 'fck', 'yeah']
+БЕЗ СТОП-СЛОВ: ['much', 'enough', 'makes', 'call', 'much', 'enough', 'makes', 'call', 'fck', 'yeah', 'public', 'word', 'fck', 'yeah', 'private', 'word', 'fck', 'yeah', 'public', 'call']
+ПОСЛЕ СТЕММИНГА: ['much', 'enough', 'make', 'call', 'much', 'enough', 'make', 'call', 'fck', 'yeah', 'public', 'word', 'fck', 'yeah', 'privat', 'word', 'fck', 'yeah', 'public', 'call']
+
+______________________________________________________________________
+Всего токенов после обработки: 4794
+Уникальных токенов: 1396
+Первые 30 уникальных токенов: ['abend', 'ablaz', 'absenc', 'absent', 'absolut', 'absorb', 'accept', 'across', 'action', 'actor', 'actress', 'adjust', 'adolf', 'affair', 'afford', 'age', 'aggress', 'ago', 'ahead', 'aint', 'air', 'alert', 'alien', 'align', 'aliv', 'all', 'allegi', 'allein', 'allow', 'almost']
